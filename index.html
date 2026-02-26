@@ -25,6 +25,7 @@
 
   <!--=====  JS SCRIPT LINK =======-->
   <script src="assets/js/jquery-3-7-1.min.js"></script>
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.51/build/spline-viewer.js"></script>
 </head>
 
 <body class="body1">
@@ -50,6 +51,14 @@
     </div>
   </div>
   <!--===== PROGRESS ENDS=======-->
+
+  <div class="wrapper">
+  <div class="image-container">
+    <img class="xoom-img" src="assets/images/intro_img.webp" alt="image">
+  </div>
+</div>
+
+
 
   <!--===== SIDEBAR STARTS=======-->
   <div class="header-site-icon">
@@ -98,6 +107,7 @@
 
   <!--=====HEADER START=======-->
   <header>
+    
     <div class="header-area homepage1 header header-sticky" id="header">
       <div class="container">
         <div class="row">
@@ -114,7 +124,7 @@
                 </div>
               </div>
               <div class="btn-area d-lg-flex">
-                <div class="theme-toggle-container">
+                <!-- <div class="theme-toggle-container">
                   <label class="theme-switch">
                     <input type="checkbox" id="theme-toggle" />
                     <span class="slider">
@@ -122,8 +132,8 @@
                       <i class="fas fa-sun icon sun-icon"></i>
                     </span>
                   </label>
-                </div>
-                <a href="contact.html" class="vl-btn1">HIRE ME
+                </div> -->
+                <a href="#list-item-8" class="vl-btn1">HIRE ME
                   <span><img src="assets/images/icons/mail1.svg" alt="" /></span></a>
                 <button class="hamburger_menu">
                   <img src="assets/images/bars-icons1.svg" alt="" />
@@ -139,10 +149,17 @@
 
   <!--===== MAIN AREA STARTS =======-->
   <div class="main-hero-area parallaxie">
+    
     <div class="container">
       <div class="row">
         <div class="col-lg-4">
+          
+
           <div class="personal-contact-box" data-aos="fade-right" data-aos-duration="1000">
+            <div class="namaste-wrapper fixed-top d-flex align-items-center justify-content-center translate-middle-y">
+          <span id="namasteText">नमस्ते</span>
+        </div>
+
             <div id="list-example" class="list-group">
               <a class="list-group-item list-group-item-action active" href="#list-item-1"><img
                   src="assets/images/home1.svg" alt="" /><span>Home</span></a>
@@ -171,6 +188,9 @@
                   src="assets/images/home7.svg" alt="" />
                 <span>Contact Us</span></a>
             </div>
+
+
+              
             <div class="img1 image-anime reveal">
               <img src="assets/images/author.png" alt="" />
             </div>
@@ -258,6 +278,7 @@
             </div>
             <!--===== HERO AREA ENDS =======-->
             <div class="space50"></div>
+           <spline-viewer class="position-fixed robo" url="https://prod.spline.design/955n5eUZYq3Eh9O6/scene.splinecode" style="inset: 0 ;"></spline-viewer>
             <div id="list-item-2">
               <!--===== ABOUT AREA STARTS =======-->
               <div class="about-section-area">
@@ -551,7 +572,7 @@
                               <div class="space24"></div>
                               <p>
                                 Ensuring seamless user experience across all
-                                devices—desktops, tablets, and smartphones.
+                                devices desktops, tablets, and smartphones.
                               </p>
                             </div>
                           </div>
@@ -1098,7 +1119,7 @@
                         <div class="space24"></div>
                         <div class="mans-area">
                           <div class="man">
-                            <img src="assets/images/all-images/testimonials/tesi-img2.png" alt="" />
+                            <img src="assets/images/favicon.png" alt="" />
                           </div>
                           <div class="content">
                             <a href="#">Chris Glasser</a>
@@ -1134,7 +1155,7 @@
                         <div class="space24"></div>
                         <div class="mans-area">
                           <div class="man">
-                            <img src="assets/images/all-images/testimonials/tesi-img3.png" alt="" />
+                            <img src="assets/images/favicon.png" alt="" />
                           </div>
                           <div class="content">
                             <a href="#">Rodger Struck</a>
@@ -1170,7 +1191,7 @@
                         <div class="space24"></div>
                         <div class="mans-area">
                           <div class="man">
-                            <img src="assets/images/all-images/testimonials/tesi-img3.png" alt="" />
+                            <img src="assets/images/favicon.png" alt="" />
                           </div>
                           <div class="content">
                             <a href="#">Mary Freund</a>
@@ -1282,7 +1303,162 @@
     <p aria-hidden="true">Explore my creative portfolio</p>
   </div>
 </div>
-	</section>
+      </footer>
+      
+<!-- Container for the physics elements -->
+<div id="scene-container"></div>
+
+<!-- Hidden list to act as data source (preserving the template spirit) -->
+<ul id="color-source" style="display: none;">
+	<li>AliceBlue</li>
+	<li>AntiqueWhite</li>
+	<li>Aqua</li>
+	<li>Aquamarine</li>
+	<li>Azure</li>
+	<li>Beige</li>
+	<li>Bisque</li>
+	<li>Black</li>
+	<li>BlanchedAlmond</li>
+	<li>Blue</li>
+	<li>BlueViolet</li>
+	<li>Brown</li>
+	<li>BurlyWood</li>
+	<li>CadetBlue</li>
+	<li>Chartreuse</li>
+	<li>Chocolate</li>
+	<li>Coral</li>
+	<li>CornflowerBlue</li>
+	<li>Cornsilk</li>
+	<li>Crimson</li>
+	<li>Cyan</li>
+	<li>DarkBlue</li>
+	<li>DarkCyan</li>
+	<li>DarkGoldenRod</li>
+	<li>DarkGray</li>
+	<li>DarkGrey</li>
+	<li>DarkGreen</li>
+	<li>DarkKhaki</li>
+	<li>DarkMagenta</li>
+	<li>DarkOliveGreen</li>
+	<li>DarkOrange</li>
+	<li>DarkOrchid</li>
+	<li>DarkRed</li>
+	<li>DarkSalmon</li>
+	<li>DarkSeaGreen</li>
+	<li>DarkSlateBlue</li>
+	<li>DarkSlateGray</li>
+	<li>DarkSlateGrey</li>
+	<li>DarkTurquoise</li>
+	<li>DarkViolet</li>
+	<li>DeepPink</li>
+	<li>DeepSkyBlue</li>
+	<li>DimGray</li>
+	<li>DimGrey</li>
+	<li>DodgerBlue</li>
+	<li>FireBrick</li>
+	<li>FloralWhite</li>
+	<li>ForestGreen</li>
+	<li>Fuchsia</li>
+	<li>Gainsboro</li>
+	<li>GhostWhite</li>
+	<li>Gold</li>
+	<li>GoldenRod</li>
+	<li>Gray</li>
+	<li>Grey</li>
+	<li>Green</li>
+	<li>GreenYellow</li>
+	<li>HoneyDew</li>
+	<li>HotPink</li>
+	<li>IndianRed</li>
+	<li>Indigo</li>
+	<li>Ivory</li>
+	<li>Khaki</li>
+	<li>Lavender</li>
+	<li>LavenderBlush</li>
+	<li>LawnGreen</li>
+	<li>LemonChiffon</li>
+	<li>LightBlue</li>
+	<li>LightCoral</li>
+	<li>LightCyan</li>
+	<li>LightGoldenRodYellow</li>
+	<li>LightGray</li>
+	<li>LightGrey</li>
+	<li>LightGreen</li>
+	<li>LightPink</li>
+	<li>LightSalmon</li>
+	<li>LightSeaGreen</li>
+	<li>LightSkyBlue</li>
+	<li>LightSlateGray</li>
+	<li>LightSlateGrey</li>
+	<li>LightSteelBlue</li>
+	<li>LightYellow</li>
+	<li>Lime</li>
+	<li>LimeGreen</li>
+	<li>Linen</li>
+	<li>Magenta</li>
+	<li>Maroon</li>
+	<li>MediumAquaMarine</li>
+	<li>MediumBlue</li>
+	<li>MediumOrchid</li>
+	<li>MediumPurple</li>
+	<li>MediumSeaGreen</li>
+	<li>MediumSlateBlue</li>
+	<li>MediumSpringGreen</li>
+	<li>MediumTurquoise</li>
+	<li>MediumVioletRed</li>
+	<li>MidnightBlue</li>
+	<li>MintCream</li>
+	<li>MistyRose</li>
+	<li>Moccasin</li>
+	<li>NavajoWhite</li>
+	<li>Navy</li>
+	<li>OldLace</li>
+	<li>Olive</li>
+	<li>OliveDrab</li>
+	<li>Orange</li>
+	<li>OrangeRed</li>
+	<li>Orchid</li>
+	<li>PaleGoldenRod</li>
+	<li>PaleGreen</li>
+	<li>PaleTurquoise</li>
+	<li>PaleVioletRed</li>
+	<li>PapayaWhip</li>
+	<li>PeachPuff</li>
+	<li>Peru</li>
+	<li>Pink</li>
+	<li>Plum</li>
+	<li>PowderBlue</li>
+	<li>Purple</li>
+	<li>RebeccaPurple</li>
+	<li>Red</li>
+	<li>RosyBrown</li>
+	<li>RoyalBlue</li>
+	<li>SaddleBrown</li>
+	<li>Salmon</li>
+	<li>SandyBrown</li>
+	<li>SeaGreen</li>
+	<li>SeaShell</li>
+	<li>Sienna</li>
+	<li>Silver</li>
+	<li>SkyBlue</li>
+	<li>SlateBlue</li>
+	<li>SlateGray</li>
+	<li>SlateGrey</li>
+	<li>Snow</li>
+	<li>SpringGreen</li>
+	<li>SteelBlue</li>
+	<li>Tan</li>
+	<li>Teal</li>
+	<li>Thistle</li>
+	<li>Tomato</li>
+	<li>Turquoise</li>
+	<li>Violet</li>
+	<li>Wheat</li>
+	<li>White</li>
+	<li>WhiteSmoke</li>
+	<li>Yellow</li>
+	<li>YellowGreen</li>
+</ul>
 
 
 	<!-- <section class='marquee' style='--char-count: 22'>
@@ -1307,7 +1483,6 @@
 		</div>
 	</section> -->
 </div>
-        <img src="assets/images/img-bg-2.png" alt="" class="map">
         <!-- <div class="box-gradient2"></div> -->
       </footer>
   <!--===== MAIN AREA STARTS =======-->
@@ -1325,7 +1500,7 @@
                   <div class="col-lg-7">
                     <div class="boxes-area">
                       <div class="img1">
-                        <img src="assets/images/all-images/portfolio/portfolio-img1.png" alt="" />
+                        <img src="assets/images/dashboard/bundleify-dashboard.png" alt="" class="preview-image" />
                       </div>
                       <div class="content">
                         <div class="tags-area">
@@ -1379,7 +1554,6 @@
     <div class="bg-overlay"></div>
   </div>
   <!--===== POPUP ENDS =======-->
-
   <!--===== JS SCRIPT LINK =======-->
   <script src="assets/js/jquery-3-7-1.min.js"></script>
   <script src="assets/js/fontawesome.js"></script>
@@ -1485,19 +1659,7 @@
           .classList.remove("model-open");
       });
   </script>
-  <script>
-    // Open Modal
-    document.querySelectorAll('.open-project-modal').forEach(el => {
-      el.addEventListener('click', () => {
-        document.querySelector('.custom-model-main').classList.add('active');
-      });
-    });
-
-    // Close Modal
-    document.querySelector('.close-btn').addEventListener('click', () => {
-      document.querySelector('.custom-model-main').classList.remove('active');
-    });
-  </script>
+ 
   <script>
 
 
@@ -1586,6 +1748,126 @@ $('.experience-item').click(function () {
       updateTimeline();
     });
   </script>
+
+  <!-- <script>
+  document.querySelectorAll('.tmponhover').forEach((el) => {
+  el.addEventListener('mousemove', (e) => {
+    const rect = el.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+    el.style.setProperty('--x', `${x}px`);
+    el.style.setProperty('--y', `${y}px`);
+  });
+});
+    
+  </script> -->
+
+       <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const previewImage = document.querySelector(".preview-image");
+    const fullscreenOverlay = document.getElementById("fullscreenPreview");
+    const fullscreenImg = document.getElementById("fullscreenImg");
+    const closeBtnn = document.querySelector(".close-btnn");
+
+    // Open preview
+    previewImage.addEventListener("click", function () {
+      fullscreenImg.src = this.src;
+      fullscreenOverlay.style.display = "flex";
+    });
+
+    // Close on X click
+    closeBtnn.addEventListener("click", function () {
+      fullscreenOverlay.style.display = "none";
+    });
+
+    
+  });
+</script>
+
+<script>
+    // Open Modal
+    document.querySelectorAll('.open-project-modal').forEach(el => {
+      el.addEventListener('click', () => {
+        document.querySelector('.custom-model-main').classList.add('active');
+      });
+    });
+
+    // Close Modal
+    document.querySelector('.close-btn').addEventListener('click', () => {
+      document.querySelector('.custom-model-main').classList.remove('active');
+
+    });
+  </script>
+  <script>
+  const greetings = [
+    "नमस्ते",
+    "Hello",
+    "Hola",
+    "Bonjour",
+    "Ciao",
+    "नमस्ते",
+    "Olá",
+    "こんにちは",
+    "안녕하세요",
+    "你好",
+    "السلام عليكم",
+    "Merhaba",
+    "Здравствуйте",
+    "Hej",
+    "Ahoj",
+    "Halo",
+    "Xin chào",
+    "नमस्कार",
+    "Goddag",
+    "Sawubona",
+    "ਸਤ ਸ੍ਰੀ ਅਕਾਲ"
+  ];
+
+  let i = 0;
+  const el = document.getElementById("namasteText");
+
+  setInterval(() => {
+    i = (i + 1) % greetings.length;
+    el.textContent = greetings[i];
+  }, 200); // 👈 speed control (lower = faster)
+</script>
+
+<script>
+  console.clear();
+
+gsap.registerPlugin(ScrollTrigger);
+  
+window.addEventListener("load", () => {
+  gsap
+    .timeline({
+      scrollTrigger: {
+        trigger: ".wrapper",
+        start: "top top",
+        end: "+=150%",
+        pin: true,
+        scrub: true,
+        // markers: true
+      }
+    })
+    .to(".xoom-img", {
+      scale: 2,
+      z: 350,
+      transformOrigin: "center center",
+      ease: "power1.inOut"
+    })
+    .to(
+      ".section.hero",
+      {
+        scale: 1.1,
+        transformOrigin: "center center",
+        ease: "power1.inOut"
+      },
+      "<"
+    );
+});
+
+</script>
 </body>
 
 </html>
+

@@ -37,6 +37,168 @@
     height: 100%;
     position: unset;
   }
+
+  .header-area.homepage1 {
+    position: absolute;
+    width: auto;
+    z-index: 9;
+    padding: 16px 0;
+    transition: all 0.4s;
+    top: 50px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .card-item {
+    transition: all 0.5s ease;
+
+  }
+
+  .theme-toggle-container {
+    border: 0;
+  }
+
+  @media (max-width:992px) {
+    .header-area.homepage1 {
+      margin: 0 auto !important;
+    }
+
+    .header-area.homepage1 .header-elements .btn-area .vl-btn1 {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .tf-footer.style-1 {
+      padding: 171px 0 214px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .header-area.homepage1 .header-elements .btn-area .vl-btn1 {
+      display: block;
+    }
+
+    .header-area.homepage1 .header-elements .btn-area {
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .theme-toggle-container {
+      padding-right: 0;
+    }
+
+    .animated-section-title {
+      font-size: 1.8rem;
+      ;
+    }
+
+    .header-area.homepage1 {
+      position: absolute;
+      width: 100%;
+      z-index: 9;
+      padding: 16px 0;
+      transition: all 0.4s;
+      top: 50px;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      margin: auto !important;
+    }
+
+    .header-area.homepage1 .header-elements {
+      justify-content: center;
+
+    }
+
+    .tf-footer.style-1 {
+      padding: 0;
+    }
+  }
+
+  .card-item.hide {
+    opacity: 0;
+    transform: scale(0);
+    pointer-events: none;
+    display: none;
+
+  }
+
+  /* Owl Carousel Nav Buttons - Dark Theme */
+  .owl-nav {
+    margin-top: 50px;
+    width: fit-content;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    pointer-events: none;
+    background: rgba(255, 255, 255, 0.05);
+    /* subtle dark bg */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 100px;
+    gap: 20px;
+    padding: 6px 14px !important;
+    display: none;
+  }
+
+  .owl-nav button {
+    pointer-events: auto;
+    background: #1e1e1e;
+    /* dark button */
+    color: #ccc;
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    font-size: 22px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.6);
+  }
+
+  .owl-nav button:hover {
+    background: #ffae00 !important;
+    /* gold hover for contrast */
+    color: #000;
+    transform: scale(1.1);
+    box-shadow: 0px 0px 12px rgba(255, 174, 0, 0.6);
+    /* glowing hover */
+  }
+
+  .owl-nav button:hover span {
+    color: #000;
+  }
+
+  .owl-nav button span {
+    font-size: 37px;
+    line-height: 1;
+    font-weight: bold;
+    margin-top: -8px;
+    color: #fff;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .owl-nav button {
+      width: 36px;
+      height: 36px;
+      font-size: 18px;
+    }
+
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .owl-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
 </style>
 
 <body class="body1">
@@ -63,179 +225,818 @@
     </div>
   </div>
   <!--===== PROGRESS ENDS=======-->
-
-
-<!-- ---------- AI Tools --------------- -->
- 
-    <div class="btn-area1 text-center  mt-5" >
-              <a href="index.html" class="vl-btn1 ml-3">Back to Home  <i class="fas fa-home icon-home mx-3"></i></a>
+  <!--=====HEADER START=======-->
+  <header>
+    <div class="header-area homepage1 header header-sticky" id="header">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="header-elements">
+              <div class="btn-area d-lg-flex">
+                <div class="theme-toggle-container">
+                  <label class="theme-switch">
+                    <input type="checkbox" id="theme-toggle" />
+                    <span class="slider">
+                      <i class="fas fa-moon icon moon-icon"></i>
+                      <i class="fas fa-sun icon sun-icon"></i>
+                    </span>
+                  </label>
+                </div>
+                <div class="btn-area1 text-center">
+                  <a href="index.html" class="vl-btn1 ml-3">Back to Home <i class="fas fa-home icon-home mx-3"></i></a>
+                </div>
+              </div>
             </div>
-             
-  <!-- Section Title -->
-<div class="section-title-container">
-  <h2 class="animated-section-title">AI Tools</h2>
-  <div class="underline"></div>
-</div>
-  <div id="list-item-5 pt-0" >
-    <!--===== PORTFOLIO AREA STARTS =======-->
-    <div class="portfolio-slide" data-aos="zoom-in" data-aos-duration="1000">
-      <div class="slider owl-carousel">
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/logins/songbeastai.gif" alt="SongBeast AI"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>SongBeast AI - Modern Login UI</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/logins/vidiogenie.gif" alt="VidioGenie AI"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>VidioGenie AI - Modern Login UI</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/dashboard/ainewavatar-dashboard.gif" alt="AiNewsAvatar"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>AiNewsAvatar - Glassy Dashboard UI</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/dashboard/creatixio-dashboard.gif" alt="Creatixio"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>Creatixio AI - Modern Dashboard UI</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item project-card open-project-modal" data-title="Medazin - Hospitality Theme"
-          data-date="23 March 2025" data-author="Vijay Prakash" data-image="assets/images/themes/Medazin-Theme.gif"
-          data-desc1="MagicStudio AI revolutionizes modern ecommerce..."
-          data-desc2="It empowers businesses to grow smarter and faster." data-category="AI Ecommerce"
-          data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
-          data-vision="Empowering digital commerce with smarter, AI-driven tools."
-          data-link="https://magicstudioai.com/demo/medazin">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/themes/Medazin-Theme.gif" alt="Medazin Hospitality Theme"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>Medazin - Hospitality Theme</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
           </div>
         </div>
       </div>
     </div>
+  </header>
+  <!--=====HEADER END =======-->
 
-    <!--===== PORTFOLIO AREA ENDS =======-->
-  </div>
-  
-<!-- ---------- AI Tools End --------------- -->
 
- <!-- ---------- Dashboard Designs --------------- -->
-  
-  <!-- Section Title -->
-<div class="section-title-container">
-  <h2 class="animated-section-title">Dashboard UI</h2>
-  <div class="underline"></div>
-</div>
-  <div id="list-item-5 pt-0" >
-    <!--===== PORTFOLIO AREA STARTS =======-->
-    <div class="portfolio-slide" data-aos="zoom-in" data-aos-duration="1000">
-      <div class="slider owl-carousel" >
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/logins/songbeastai.gif" alt="SongBeast AI"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>SongBeast AI - Modern Login UI</h1>
+  <div class="container" style="margin-top: 100px; margin-bottom: 50px;">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="tab-filter-container">
+          <div class="tab-filter">
+            <div class="active-bg"></div>
 
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/logins/vidiogenie.gif" alt="VidioGenie AI"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>VidioGenie AI - Modern Login UI</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/dashboard/ainewavatar-dashboard.gif" alt="AiNewsAvatar"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>AiNewsAvatar - Glassy Dashboard UI</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/dashboard/creatixio-dashboard.gif" alt="Creatixio"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>Creatixio AI - Modern Dashboard UI</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
-          </div>
-        </div>
-
-        <div class="item project-card open-project-modal" data-title="Medazin - Hospitality Theme"
-          data-date="23 March 2025" data-author="Vijay Prakash" data-image="assets/images/themes/Medazin-Theme.gif"
-          data-desc1="MagicStudio AI revolutionizes modern ecommerce..."
-          data-desc2="It empowers businesses to grow smarter and faster." data-category="AI Ecommerce"
-          data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
-          data-vision="Empowering digital commerce with smarter, AI-driven tools."
-          data-link="https://magicstudioai.com/demo/medazin">
-          <div class="portfolio-img-top" style="text-align: center">
-            <img src="assets/images/themes/Medazin-Theme.gif" alt="Medazin Hospitality Theme"
-              style="max-width: 100%; height: auto; border-radius: 10px;" />
-          </div>
-          <div class="portfolio-content">
-            <h1>Medazin - Hospitality Theme</h1>
-
-            <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            <!-- <div class="tab active" data-filter="all"> All</div> -->
+            <div class="tab active" data-filter="dashboard">Dashboard</div>
+            <div class="tab" data-filter="login">Login</div>
+            <div class="tab" data-filter="ai"> AI Tools</div>
+            <div class="tab" data-filter="graphics"> Graphics</div>
+            <div class="tab" data-filter="certificates"> Certificates</div>
+            <div class="tab" data-filter="websites"> Websites</div>
           </div>
         </div>
       </div>
     </div>
-
-    <!--===== PORTFOLIO AREA ENDS =======-->
   </div>
-  
-<!-- ---------- Dashboard Designs End --------------- -->
+
+  <!-- ---------- Dashboard Tools --------------- -->
+
+  <!-- Section Title -->
+  <div data-category="dashboard" class="dashboard-box card-item" data-aos-duration="1000">
+    <div class="section-title-container">
+      <img src="assets/images/dashboard-tools.png" alt="">
+      <h2 class="animated-section-title">Dashboard UI</h2>
+      <div class="underline"></div>
+    </div>
+    <div id="list-item-5 pt-0">
+      <div class="portfolio-slide">
+        <div class="slider_ owl-carousel">
+
+          <!-- AutoFaceAI Dashboard -->
+          <div class="item project-card open-project-modal" data-title="AutoFaceAI Dashboard" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/dashboard/AutoFaceAI-dashboard.gif"
+            data-desc1="Transform Your Ideas into Engaging AI Videos Instantly!"
+            data-desc2="Pick from DFY avatars, upload your own, or create a custom AI avatar—producing studio-quality videos without actors, cameras, or editing hassles."
+            data-category="AI Video Creation" data-tech="HTML, CSS, JavaScript, jQuery, Bootstrap"
+            data-vision="Empowering creators to generate, customize, and enhance digital avatars with cutting-edge AI."
+            data-link="https://magicstudioai.com/demo/autofaceai">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/AutoFaceAI-dashboard.gif" alt="AutoFaceAI Dashboard"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AutoFaceAI Dashboard</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- AI AutoSite Dashboard -->
+          <div class="item project-card open-project-modal" data-title="AI AutoSite Dashboard" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/dashboard/aiautosite-dashboard.jpg"
+            data-desc1="AI AutoSite helps you build websites instantly using AI."
+            data-desc2="Automating site creation for speed and scalability." data-category="AI Website Builder"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Make website creation as easy as a single click."
+            data-link="https://magicstudioai.com/demo/aiautosite">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/aiautosite-dashboard.jpg" alt="AI AutoSite Dashboard"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AI AutoSite Dashboard</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- AI Model Suite -->
+          <div class="item project-card open-project-modal" data-title="AI Model Suite" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/dashboard/aimodelsuite-dashboard.png"
+            data-desc1="AI Model Suite centralizes and manages multiple AI models."
+            data-desc2="Boosts productivity by integrating AI tools in one place." data-category="AI Tools Platform"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Unifying AI tools for seamless workflows."
+            data-link="https://magicstudioai.com/demo/aimodelsuite">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/aimodelsuite-dashboard.png" alt="AI Model Suite"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AI Model Suite</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- AI New Avatar -->
+          <div class="item project-card open-project-modal" data-title="AI New Avatar" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/dashboard/ainewavatar-dashboard.gif"
+            data-desc1="AI New Avatar creates lifelike avatars using AI."
+            data-desc2="Perfect for branding, content creation, and virtual presence."
+            data-category="AI Avatar Generator" data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Bring your digital personality to life."
+            data-link="https://magicstudioai.com/demo/ainewavatar">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/ainewavatar-dashboard.gif" alt="AI New Avatar"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AI New Avatar</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- Bundleify -->
+          <div class="item project-card open-project-modal" data-title="Bundleify Dashboard" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/dashboard/bundleify-dashboard.png"
+            data-desc1="Bundleify packages and sells products smarter with AI."
+            data-desc2="Designed for eCommerce bundling and upselling." data-category="AI Ecommerce"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Boost sales with smart product bundling."
+            data-link="https://magicstudioai.com/demo/bundleify">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/bundleify-dashboard.png" alt="Bundleify Dashboard"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Bundleify Dashboard</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- Tutoric -->
+          <div class="item project-card open-project-modal" data-title="Tutoric Dashboard" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/dashboard/tutoric-dashboard.gif"
+            data-desc1="Tutoric makes AI-powered learning interactive and fun."
+            data-desc2="Designed for educators, trainers, and students." data-category="AI Education"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Empowering education with AI interactivity."
+            data-link="https://magicstudioai.com/demo/tutoric">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/tutoric-dashboard.gif" alt="Tutoric Dashboard"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Tutoric Dashboard</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- VidIntel AI -->
+          <div class="item project-card open-project-modal" data-title="VidIntel AI Dashboard" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/dashboard/vidintelai-dashboard.gif"
+            data-desc1="VidIntel AI analyzes videos for deep insights."
+            data-desc2="Great for marketing, security, and content strategy." data-category="AI Video Analytics"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Unlock video intelligence effortlessly."
+            data-link="https://magicstudioai.com/demo/vidintelai">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/vidintelai-dashboard.gif" alt="VidIntel AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>VidIntel AI Dashboard</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- Vidiogenie AI -->
+          <div class="item project-card open-project-modal" data-title="Vidiogenie AI Dashboard"
+            data-date="23 March 2025" data-author="Vijay Prakash"
+            data-image="assets/images/dashboard/vidiogenieai-dashboard.png"
+            data-desc1="Vidiogenie AI creates engaging videos automatically."
+            data-desc2="Ideal for marketing, content creators, and businesses." data-category="AI Video Creator"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Automating video creation with AI magic."
+            data-link="https://magicstudioai.com/demo/vidiogenieai">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/vidiogenieai-dashboard.png" alt="Vidiogenie AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Vidiogenie AI Dashboard</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--===== PORTFOLIO AREA ENDS =======-->
+    </div>
+  </div>
+
+  <!-- ---------- Dashboard  End --------------- -->
+  <!-- ---------- AI Tools --------------- -->
+
+  <!-- Section Title -->
+  <div data-category="ai" class="ai-tools-box card-item" data-aos-duration="3000">
+    <div class="section-title-container">
+      <img src="assets/images/ai-tools.png" alt="">
+      <h2 class="animated-section-title">AI Tools</h2>
+      <div class="underline"></div>
+    </div>
+    <div id="list-item-5 pt-0">
+      <div class="portfolio-slide">
+        <div class="slider_ owl-carousel">
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/songbeastai.gif" alt="SongBeast AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>SongBeast AI - Modern Login UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/vidiogenie.gif" alt="VidioGenie AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>VidioGenie AI - Modern Login UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/ainewavatar-dashboard.gif" alt="AiNewsAvatar"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AiNewsAvatar - Glassy Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/creatixio-dashboard.gif" alt="Creatixio"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Creatixio AI - Modern Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------- AI Tools End --------------- -->
+
+  <!-- ---------- Login page Designs --------------- -->
+
+  <!-- Section Title -->
+  <div class="login-box card-item" data-category="login" data-aos-duration="12000">
+    <div class="section-title-container">
+      <img src="assets/images/login-tools.png " alt="">
+      <h2 class="animated-section-title">Login UI</h2>
+      <div class="underline"></div>
+    </div>
+    <div id="list-item-5 pt-0">
+      <div class="portfolio-slide">
+        <div class="slider_ owl-carousel">
+          <!-- AI AutoSite Login -->
+          <div class="item project-card open-project-modal" data-title="AI AutoSite Login UI" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/aiautosite-login.png"
+            data-desc1="AI AutoSite Login UI designed with modern AI-powered aesthetics."
+            data-desc2="Clean, responsive, and user-friendly login experience." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Making website access smart and elegant."
+            data-link="https://magicstudioai.com/demo/aiautosite-login">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/aiautosite-login.png" alt="AI AutoSite Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AI AutoSite Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- AI Mart Login -->
+          <div class="item project-card open-project-modal" data-title="AI Mart Login UI" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/aimart-login.png"
+            data-desc1="AI Mart Login combines eCommerce with sleek UI."
+            data-desc2="Built for online shoppers and marketplace platforms." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Simple, fast, and secure shopping login experience."
+            data-link="https://magicstudioai.com/demo/aimart-login">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/aimart-login.png" alt="AI Mart Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AI Mart Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- AI Model Suite Login -->
+          <div class="item project-card open-project-modal" data-title="AI Model Suite Login UI"
+            data-date="23 March 2025" data-author="Vijay Prakash"
+            data-image="assets/images/logins/aimodelsuite-login.png"
+            data-desc1="AI Model Suite login for managing AI projects."
+            data-desc2="Smart, organized, and user-friendly access." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="One login for all your AI tools."
+            data-link="https://magicstudioai.com/demo/aimodelsuite-login">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/aimodelsuite-login.png" alt="AI Model Suite Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AI Model Suite Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- AI News Avatar Login -->
+          <div class="item project-card open-project-modal" data-title="AI News Avatar Login UI"
+            data-date="23 March 2025" data-author="Vijay Prakash" data-image="assets/images/logins/ainewsavatar.png"
+            data-desc1="AI News Avatar login designed for media platforms."
+            data-desc2="Seamless login for news creators and avatar managers." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Log in and bring your AI avatars to life."
+            data-link="https://magicstudioai.com/demo/ainewsavatar">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/ainewsavatar.png" alt="AI News Avatar Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AI News Avatar Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- AutoFaceAI Login -->
+          <div class="item project-card open-project-modal" data-title="AutoFaceAI Login UI" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/autofaceai-login.png"
+            data-desc1="AutoFaceAI Login UI powered by facial recognition."
+            data-desc2="Secure, smart, and next-gen login experience." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Redefining authentication with AI face login."
+            data-link="https://magicstudioai.com/demo/autofaceai-login">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/autofaceai-login.png" alt="AutoFaceAI Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AutoFaceAI Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- Bundleify Login -->
+          <div class="item project-card open-project-modal" data-title="Bundleify Login UI" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/bundleify-login.png"
+            data-desc1="Bundleify login system for eCommerce bundles."
+            data-desc2="Efficient, sleek login for online sellers." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Smarter login for smarter selling."
+            data-link="https://magicstudioai.com/demo/bundleify-login">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/bundleify-login.png" alt="Bundleify Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Bundleify Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- Charlee Login -->
+          <div class="item project-card open-project-modal" data-title="Charlee Login UI" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/charlee.gif"
+            data-desc1="Charlee Login with modern interactive animations."
+            data-desc2="Friendly and futuristic design for AI users." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP" data-vision="Fun and secure login experience."
+            data-link="https://magicstudioai.com/demo/charlee">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/charlee.gif" alt="Charlee Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Charlee Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- CourseMate AI Login -->
+          <div class="item project-card open-project-modal" data-title="CourseMate AI Login UI"
+            data-date="23 March 2025" data-author="Vijay Prakash" data-image="assets/images/logins/coursemateai.png"
+            data-desc1="CourseMate AI Login designed for learning platforms."
+            data-desc2="Smooth and secure login for students and educators." data-category="AI Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Making education more accessible with smart login."
+            data-link="https://magicstudioai.com/demo/coursemateai">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/coursemateai.png" alt="CourseMate AI Login UI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>CourseMate AI Login UI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+          <!-- MagicStore Login -->
+          <div class="item project-card open-project-modal" data-title="MagicStore Login" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/magicstore-login.gif"
+            data-desc1="MagicStore Login offers a sleek and interactive authentication experience."
+            data-desc2="Designed for speed, simplicity, and modern ecommerce platforms." data-category="Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Simplifying login experiences with stylish, modern design."
+            data-link="https://magicstudioai.com/demo/magicstore">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/magicstore-login.gif" alt="MagicStore Login"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>MagicStore Login</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- MeetBuddy Login -->
+          <div class="item project-card open-project-modal" data-title="MeetBuddy Login" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/meetbuddy.gif"
+            data-desc1="MeetBuddy Login provides a friendly and intuitive login design."
+            data-desc2="Perfect for social and community-driven platforms." data-category="Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Making social logins more engaging and human-centered."
+            data-link="https://magicstudioai.com/demo/meetbuddy">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/meetbuddy.gif" alt="MeetBuddy Login"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>MeetBuddy Login</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- Numerology Login -->
+          <div class="item project-card open-project-modal" data-title="Numerology Login" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/numerology.png"
+            data-desc1="Numerology Login introduces a mystical and creative login design."
+            data-desc2="Perfect for apps with personality insights and astrology features." data-category="Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Blending creativity with functionality in user authentication."
+            data-link="https://magicstudioai.com/demo/numerology">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/numerology.png" alt="Numerology Login"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Numerology Login</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- SongBeast AI Login -->
+          <div class="item project-card open-project-modal" data-title="SongBeast AI Login" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/songbeastai.gif"
+            data-desc1="SongBeast AI Login is crafted for music enthusiasts and creators."
+            data-desc2="A vibrant, dynamic login flow with music-inspired visuals." data-category="Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Revolutionizing how users connect with music apps."
+            data-link="https://magicstudioai.com/demo/songbeastai">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/songbeastai.gif" alt="SongBeast AI Login"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>SongBeast AI Login</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- VidIntelAI Login -->
+          <div class="item project-card open-project-modal" data-title="VidIntelAI Login" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/vidintelai-login.png"
+            data-desc1="VidIntelAI Login is built for video analytics platforms."
+            data-desc2="Delivering fast, secure, and futuristic login UI." data-category="Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Empowering video platforms with smarter login flows."
+            data-link="https://magicstudioai.com/demo/vidintelai">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/vidintelai-login.png" alt="VidIntelAI Login"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>VidIntelAI Login</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- Vidiogenie Login -->
+          <div class="item project-card open-project-modal" data-title="Vidiogenie Login" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/vidiogenie.gif"
+            data-desc1="Vidiogenie Login brings creativity to video generation platforms."
+            data-desc2="Smooth and stylish login tailored for creators." data-category="Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Making login a seamless step in video creation journeys."
+            data-link="https://magicstudioai.com/demo/vidiogenie">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/vidiogenie.gif" alt="Vidiogenie Login"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Vidiogenie Login</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <!-- YT Cloner Login -->
+          <div class="item project-card open-project-modal" data-title="YT Cloner Login" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/ytcloner.png"
+            data-desc1="YT Cloner Login is designed for YouTube content replication tools."
+            data-desc2="Simple yet powerful authentication for creators and marketers." data-category="Login UI"
+            data-tech="HTML, CSS, JavaScript, Bootstrap, GSAP"
+            data-vision="Making login effortless for video creators everywhere."
+            data-link="https://magicstudioai.com/demo/ytcloner">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/ytcloner.png" alt="YT Cloner Login"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>YT Cloner Login</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+          <!-- Engagify -->
+          <div class="item project-card open-project-modal" data-title="Engagify" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/engagify.png"
+            data-desc1="Engagify boosts user interaction with AI-powered engagement tools."
+            data-desc2="Helping brands and creators increase retention and community activity."
+            data-category="AI Engagement Platform" data-tech="HTML, CSS, JavaScript, Bootstrap"
+            data-vision="Transform the way people engage online with smart automation."
+            data-link="https://magicstudioai.com/demo/engagify">
+
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/engagify.png" alt="Engagify"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+
+            <div class="portfolio-content">
+              <h1>Engagify</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+
+          <!-- Lexi AI -->
+          <div class="item project-card open-project-modal" data-title="Lexi AI" data-date="23 March 2025"
+            data-author="Vijay Prakash" data-image="assets/images/logins/lexiai.png"
+            data-desc1="Lexi AI is an intelligent writing assistant for content creators."
+            data-desc2="Streamlining blogs, emails, and social posts with powerful AI copywriting."
+            data-category="AI Writing Assistant" data-tech="HTML, CSS, JavaScript, Bootstrap"
+            data-vision="Empower creators with smart, natural, and context-aware writing tools."
+            data-link="https://magicstudioai.com/demo/lexiai">
+
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/lexiai.png" alt="Lexi AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+
+            <div class="portfolio-content">
+              <h1>Lexi AI</h1>
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+
+
+        </div>
+      </div>
+
+      <!--===== PORTFOLIO AREA ENDS =======-->
+    </div>
+  </div>
+
+  <!-- ---------- Login page Designs End --------------- -->
+
+  <!-- ---------- Websites Designs --------------- -->
+
+  <!-- Section Title -->
+  <div class="webiste-box card-item " data-category="websites" data-aos-duration="5000">
+    <div class="section-title-container">
+      <img src="assets/images/websites.png " alt="">
+      <h2 class="animated-section-title">Websites UI</h2>
+      <div class="underline"></div>
+    </div>
+    <div id="list-item-5 pt-0">
+      <div class="portfolio-slide">
+        <div class="slider_ owl-carousel">
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/songbeastai.gif" alt="SongBeast AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>SongBeast AI - Modern Login UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/vidiogenie.gif" alt="VidioGenie AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>VidioGenie AI - Modern Login UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/ainewavatar-dashboard.gif" alt="AiNewsAvatar"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AiNewsAvatar - Glassy Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/creatixio-dashboard.gif" alt="Creatixio"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Creatixio AI - Modern Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- ---------- Websites Designs End --------------- -->
+
+  <!-- ---------- Graphics Designs --------------- -->
+
+  <!-- Section Title -->
+  <div class="graphics-box card-item " data-category="graphics" data-aos-duration="8000">
+    <div class="section-title-container">
+      <img src="assets/images/canva.png " alt="">
+      <img src="assets/images/figma.png " alt="" style="right: 0;
+    rotate: 0deg;
+    top: -56px;">
+      <h2 class="animated-section-title">Graphics Figma/Canva</h2>
+      <div class="underline"></div>
+    </div>
+    <div id="list-item-5 pt-0">
+      <div class="portfolio-slide">
+        <div class="slider_ owl-carousel">
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/songbeastai.gif" alt="SongBeast AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>SongBeast AI - Modern Login UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/vidiogenie.gif" alt="VidioGenie AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>VidioGenie AI - Modern Login UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/ainewavatar-dashboard.gif" alt="AiNewsAvatar"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AiNewsAvatar - Glassy Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/creatixio-dashboard.gif" alt="Creatixio"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Creatixio AI - Modern Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ---------- Graphics Designs End --------------- -->
+
+
+  <!-- ---------- Certificates Start --------------- -->
+
+  <!-- Section Title -->
+  <div class="certificate-box card-item " data-category="certificates" data-aos-duration="10000">
+    <div class="section-title-container">
+      <img src="assets/images/certificates.png " alt="">
+      <h2 class="animated-section-title">Certificates</h2>
+      <div class="underline"></div>
+    </div>
+    <div id="list-item-5 pt-0">
+      <div class="portfolio-slide">
+        <div class="slider_ owl-carousel">
+         <div class="item project-card open-project-modal" data-title="Certificate 1" data-image="assets/images/certifications/certificate1.jpg">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/certifications/certificate1.jpg" alt="Certificate 1"
+                style="max-width:100%; height:auto; border-radius:10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Certificate 1</h1>
+            </div>
+          </div>
+          
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/logins/vidiogenie.gif" alt="VidioGenie AI"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>VidioGenie AI - Modern Login UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/ainewavatar-dashboard.gif" alt="AiNewsAvatar"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>AiNewsAvatar - Glassy Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="portfolio-img-top" style="text-align: center">
+              <img src="assets/images/dashboard/creatixio-dashboard.gif" alt="Creatixio"
+                style="max-width: 100%; height: auto; border-radius: 10px;" />
+            </div>
+            <div class="portfolio-content">
+              <h1>Creatixio AI - Modern Dashboard UI</h1>
+
+              <a href="javascript:void(0)" class="vl-btn1 click-here">View Details</a>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- ---------- Certificates End --------------- -->
 
   <footer class="tf-footer style-1">
     <div class="marquee">
@@ -291,7 +1092,7 @@
                   <div class="col-lg-7">
                     <div class="boxes-area">
                       <div class="img1">
-                        <img src="assets/images/all-images/portfolio/portfolio-img1.png" alt="" />
+                        <img src="assets/images/dashboard/bundleify-dashboard.png" alt="" class="preview-image" />
                       </div>
                       <div class="content">
                         <div class="tags-area">
@@ -346,6 +1147,11 @@
   </div>
   <!--===== POPUP ENDS =======-->
 
+  <!-- Fullscreen Preview Overlay -->
+  <div id="fullscreenPreview" class="fullscreen-overlay">
+    <span class="close-btnn">&times;</span>
+    <img class="fullscreen-img" id="fullscreenImg" />
+  </div>
   <!--===== JS SCRIPT LINK =======-->
   <script src="assets/js/jquery-3-7-1.min.js"></script>
 
@@ -369,7 +1175,7 @@
   <script src="assets/js/main.js"></script>
   <script>
     $(document).ready(function () {
-      $('.slider').owlCarousel({
+      $('.slider_').owlCarousel({
         loop: true,
         margin: 30,
         nav: true,
@@ -385,9 +1191,27 @@
       });
     });
   </script>
+
   <script>
-    document.getElementById("copyright-year").textContent =
-      new Date().getFullYear();
+    document.addEventListener("DOMContentLoaded", function () {
+      const previewImage = document.querySelector(".preview-image");
+      const fullscreenOverlay = document.getElementById("fullscreenPreview");
+      const fullscreenImg = document.getElementById("fullscreenImg");
+      const closeBtnn = document.querySelector(".close-btnn");
+
+      // Open preview
+      previewImage.addEventListener("click", function () {
+        fullscreenImg.src = this.src;
+        fullscreenOverlay.style.display = "flex";
+      });
+
+      // Close on X click
+      closeBtnn.addEventListener("click", function () {
+        fullscreenOverlay.style.display = "none";
+      });
+
+
+    });
   </script>
   <script>
     document.querySelectorAll(".open-project-modal").forEach((project) => {
@@ -443,95 +1267,59 @@
     // Close Modal
     document.querySelector('.close-btn').addEventListener('click', () => {
       document.querySelector('.custom-model-main').classList.remove('active');
+
     });
   </script>
+
   <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const tabs = document.querySelectorAll(".tab-filter .tab");
+      const activeBg = document.querySelector(".tab-filter .active-bg");
+      const cards = document.querySelectorAll(".card-item");
 
+      function moveActiveBg(tab) {
+        const rect = tab.getBoundingClientRect();
+        const parentRect = tab.parentElement.getBoundingClientRect();
+        activeBg.style.width = rect.width + "px";
+        activeBg.style.transform = `translateX(${rect.left - parentRect.left}px)`;
+      }
 
-    // Timeline scroll animation
-    function updateTimeline() {
-      const experienceSection = document.querySelector('.experience-section');
-      const timelineFill = document.getElementById('timelineFill');
-      // const scrollProgressFill = document.getElementById('scrollProgressFill');
-      const experienceItems = document.querySelectorAll('.experience-item');
+      // Show only dashboard cards on load
+      const defaultTab = document.querySelector('.tab[data-filter="dashboard"]');
+      if (defaultTab) {
+        defaultTab.classList.add("active");
+        moveActiveBg(defaultTab);
 
-      const sectionTop = experienceSection.offsetTop;
-      const sectionHeight = experienceSection.offsetHeight;
-      const scrollTop = window.pageYOffset;
-      const windowHeight = window.innerHeight;
+        cards.forEach(card => {
+          if (card.getAttribute("data-category") === "dashboard") {
+            card.classList.remove("hide");
+          } else {
+            card.classList.add("hide");
+          }
+        });
+      }
 
-      // Calculate scroll progress within the section
-      const sectionScrollStart = sectionTop - windowHeight / 2;
-      const sectionScrollEnd = sectionTop + sectionHeight - windowHeight / 2;
-      const scrollProgress = Math.max(0, Math.min(1, (scrollTop - sectionScrollStart) / (sectionScrollEnd - sectionScrollStart)));
+      tabs.forEach(tab => {
+        tab.addEventListener("click", () => {
+          document.querySelector(".tab.active")?.classList.remove("active");
+          tab.classList.add("active");
+          moveActiveBg(tab);
 
-      // Update timeline fill
-      const maxTimelineHeight = experienceSection.offsetHeight - 40;
-      const fillHeight = scrollProgress * maxTimelineHeight;
-      timelineFill.style.height = fillHeight + 'px';
+          const filter = tab.getAttribute("data-filter");
 
-
-
-    }
-
-    // jQuery slide animation for experience items
-    $(document).ready(function () {
-
-
-      // Initialize timeline on page load
-      updateTimeline();
-
-      // Handle scroll events for timeline animation
-      $(window).scroll(function () {
-        requestAnimationFrame(updateTimeline);
-      });
-
-      // Handle click events on experience items
-      $('.experience-item').click(function () {
-        const $this = $(this);
-        const $description = $this.find('.experience-description');
-        const $allDescriptions = $('.experience-description');
-        const $allItems = $('.experience-item');
-
-        // Close all other descriptions
-        $allDescriptions.not($description).slideUp(300);
-
-        // Remove 'active' class from other items
-        $allItems.not($this).removeClass('active');
-
-        // Toggle current description
-        $description.slideToggle(400, 'swing', function () {
-          // Toggle 'active' class on current item after animation completes
-          $this.toggleClass('active', $description.is(':visible'));
+          cards.forEach(card => {
+            if (card.getAttribute("data-category") === filter) {
+              card.classList.remove("hide");
+            } else {
+              card.classList.add("hide");
+            }
+          });
         });
       });
-      // Add hover effects
-      $('.experience-item').hover(
-        function () {
-          $(this).find('.bullet-point').css({
-            'transform': 'scale(1.3)',
-            'box-shadow': ' 0 0 10px rgba(251, 255, 0, 0.5)'
-          });
-        },
-        function () {
-          const isActive = $(this).hasClass('active');
-          $(this).find('.bullet-point').css({
-            'transform': isActive ? 'scale(1.2)' : 'scale(1)',
-            'box-shadow': isActive ? ' 0 0 10px rgba(251, 255, 0, 0.5)' : ' 0 0 10px rgba(251, 255, 0, 0.5)'
-          });
-        }
-      );
-
-      // Smooth scrolling for better timeline animation
-      $('html').css('scroll-behavior', 'smooth');
     });
 
 
 
-    // Handle window resize
-    $(window).resize(function () {
-      updateTimeline();
-    });
   </script>
 </body>
 
