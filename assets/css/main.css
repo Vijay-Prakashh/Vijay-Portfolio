@@ -6830,3 +6830,61 @@ border: 1px solid rgba(255, 255, 255, 0.3);
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.4);
 }
+
+
+
+
+/* Hide all Spline branding and logos */
+#logo,
+[class*="spline"],
+[aria-label*="Spline"],
+.spline-logo,
+.logo,
+a[href*="spline.design"],
+[href*="spline.design"],
+.spline-branding {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    height: 0 !important;
+    width: 0 !important;
+    max-height: 0 !important;
+    max-width: 0 !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.position-fixed.robo #logo{
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+
+
+/* Hide all Spline branding elements */
+spline-viewer::part(logo) {
+  display: none !important;
+}
+
+spline-viewer::part(header) {
+  display: none !important;
+}
+
+.spline-wrapper a,
+.spline-wrapper [href*="spline"],
+.spline-logo,
+.spline-branding,
+spline-viewer a[href*="spline"],
+spline-viewer [aria-label*="Spline"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  height: 0 !important;
+  width: 0 !important;
+      max-height: 0 !important;
+    max-width: 0 !important;
+}

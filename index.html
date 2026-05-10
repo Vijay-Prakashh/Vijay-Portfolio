@@ -52,11 +52,11 @@
   </div>
   <!--===== PROGRESS ENDS=======-->
 
-  <div class="wrapper">
+  <!-- <div class="wrapper">
   <div class="image-container">
     <img class="xoom-img" src="assets/images/intro_img.webp" alt="image">
   </div>
-</div>
+</div> -->
 
 
 
@@ -1866,6 +1866,41 @@ window.addEventListener("load", () => {
     );
 });
 
+</script>
+<script>
+setInterval(() => {
+  // Hide all Spline branding elements
+  document.querySelectorAll('a[href*="spline"], [aria-label*="Spline"], [class*="spline"], [class*="logo"]').forEach(el => {
+    el.style.display = 'none !important';
+    el.style.visibility = 'hidden !important';
+    el.style.opacity = '0 !important';
+    el.style.pointerEvents = 'none !important';
+    el.style.height = '0 !important';
+    el.style.width = '0 !important';
+    el.remove?.();
+  });
+  
+  // Target spline-viewer shadow DOM
+  const splineViewers = document.querySelectorAll('spline-viewer');
+  splineViewers.forEach(viewer => {
+    // Hide via CSS
+    viewer.style.setProperty('--logo-display', 'none', 'important');
+    
+    // Try to access shadow DOM
+    try {
+      const shadowRoot = viewer.shadowRoot;
+      if (shadowRoot) {
+        shadowRoot.querySelectorAll('a[href*="spline"], [class*="logo"], [aria-label*="Spline"]').forEach(el => {
+          el.style.display = 'none';
+          el.style.visibility = 'hidden';
+          el.style.opacity = '0';
+        });
+      }
+    } catch (e) {
+      // Shadow DOM access might be blocked
+    }
+  });
+}, 50);
 </script>
 </body>
 
