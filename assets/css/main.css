@@ -4963,8 +4963,8 @@ img {
   filter: brightness(0) invert(1);
 }
 
-.sidebar-logo{
-  
+.header-sticky{
+  position: sticky;
 }
 .header-site-icon .slide-bar.slide-bar1 .sidebar-info .sidebar-logo .close-mobile-menu a {
   font-size: var(--ztc-font-size-font-s32);
@@ -6891,4 +6891,23 @@ spline-viewer [aria-label*="Spline"] {
   width: 0 !important;
       max-height: 0 !important;
     max-width: 0 !important;
+}
+
+
+  .close-mobile-menu {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+  }
+
+.close-mobile-menu a {
+  width: 40px;
+  height: 40px;
+  color: var(--ztc-bg-btn-bg1) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  text-decoration: none;
 }
