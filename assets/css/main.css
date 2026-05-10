@@ -4237,7 +4237,7 @@ img {
 .header-area.homepage1 .header-elements {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: end;
   position: relative;
   transition: all 0.4s;
 }
@@ -4962,13 +4962,17 @@ img {
      object-fit: contain;
   filter: brightness(0) invert(1);
 }
+
+.sidebar-logo{
+  
+}
 .header-site-icon .slide-bar.slide-bar1 .sidebar-info .sidebar-logo .close-mobile-menu a {
   font-size: var(--ztc-font-size-font-s32);
   height: 60px;
   width: 60px;
   text-align: center;
   line-height: 60px;
-  display: inline-block;
+  display: inline-block !important;
   color: var(--ztc-text-cnone-text);
   cursor: pointer;
 }

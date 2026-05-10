@@ -66,9 +66,9 @@
       <div class="sidebar-info">
         <div class="sidebar-logo">
         
-          <div class="close-mobile-menu">
-            <a><i class="fas fa-times"></i></a>
-          </div>
+           <button class="hamburger_menu">
+                  <img src="assets/images/bars-icons1.svg" alt="" />
+                </button>
         </div>
         <div class="sidebar-content">
           <ul>
@@ -1552,6 +1552,13 @@
       </div>
     </div>
     <div class="bg-overlay"></div>
+    
+  </div>
+
+    <!-- Fullscreen Preview Overlay -->
+  <div id="fullscreenPreview" class="fullscreen-overlay">
+    <span class="close-btnn">&times;</span>
+    <img class="fullscreen-img" id="fullscreenImg" />
   </div>
   <!--===== POPUP ENDS =======-->
   <!--===== JS SCRIPT LINK =======-->
@@ -1761,29 +1768,31 @@ $('.experience-item').click(function () {
 });
     
   </script> -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
-       <script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const previewImage = document.querySelector(".preview-image");
-    const fullscreenOverlay = document.getElementById("fullscreenPreview");
-    const fullscreenImg = document.getElementById("fullscreenImg");
-    const closeBtnn = document.querySelector(".close-btnn");
+  const previewImage = document.querySelector(".preview-image");
+  const fullscreenOverlay = document.getElementById("fullscreenPreview");
+  const fullscreenImg = document.getElementById("fullscreenImg");
+  const closeBtnn = document.querySelector(".close-btnn");
 
-    // Open preview
+  // Open preview
+  if (previewImage && fullscreenOverlay && fullscreenImg) {
     previewImage.addEventListener("click", function () {
       fullscreenImg.src = this.src;
       fullscreenOverlay.style.display = "flex";
     });
+  }
 
-    // Close on X click
+  // Close preview
+  if (closeBtnn && fullscreenOverlay) {
     closeBtnn.addEventListener("click", function () {
       fullscreenOverlay.style.display = "none";
     });
+  }
 
-    
-  });
+});
 </script>
-
 <script>
     // Open Modal
     document.querySelectorAll('.open-project-modal').forEach(el => {

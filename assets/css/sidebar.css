@@ -300,7 +300,7 @@ background-color: #fff;
   z-index: 2;
   font-size: 16px;
   left: 0;
-  display: block;
+  display: block !important;
 }
 
 
