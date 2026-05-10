@@ -89,10 +89,77 @@
         $(".custom-model-main").removeClass('model-open');
     });
 
+    //========== SKILLS SWIPER AREA ============= //
+    if ($('.skillsSwiper').length && typeof Swiper !== 'undefined') {
+        var swiper = new Swiper(".skillsSwiper", {
+            effect: "coverflow",
+            grabCursor: true,
+            centeredSlides: true,
+            slidesPerView: "auto",
+            loop: true,
+            coverflowEffect: {
+                rotate: 30,
+                stretch: 0,
+                depth: 150,
+                modifier: 1,
+                slideShadows: false,
+            },
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            breakpoints: {
+                320: {
+                    slidesPerView:2,
+                },
+                640: {
+                    slidesPerView: 2,
+                },
+                1024: {
+                    slidesPerView: 3,
+                },
+            },
+        });
+    }
+
+
+
 })(jQuery);
 
+//========== TESTIMONIAL SWIPER AREA ============= //
+if ($('.testimonialSwiper').length && typeof Swiper !== 'undefined') {
+    var swiperTestimonial = new Swiper(".testimonialSwiper", {
+        effect: "flip",
+        slidesPerView: 1,
+        spaceBetween: 30,
+        loop: true,
+        autoplay: {
+            delay: 4000,
+            disableOnInteraction: false,
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+    });
+}
+
 //========== GSAP AREA ============= //
-if ($('.reveal').length) { gsap.registerPlugin(ScrollTrigger); let revealContainers = document.querySelectorAll(".reveal"); revealContainers.forEach((container) => { let image = container.querySelector("img"); let tl = gsap.timeline({ scrollTrigger: { trigger: container, toggleActions: "play none none none" } }); tl.set(container, { autoAlpha: 1 }); tl.from(container, 1.5, { xPercent: -100, ease: Power2.out }); tl.from(image, 1.5, { xPercent: 100, scale: 1.3, delay: -1.5, ease: Power2.out }); }); }
+if ($('.reveal').length) {
+    gsap.registerPlugin(ScrollTrigger);
+    let revealContainers = document.querySelectorAll(".reveal");
+    revealContainers.forEach((container) => {
+        let image = container.querySelector("img");
+        let tl = gsap.timeline({ scrollTrigger: { trigger: container, toggleActions: "play none none none" } });
+        tl.set(container, { autoAlpha: 1 });
+        tl.from(container, 1.5, { xPercent: -100, ease: Power2.out });
+        tl.from(image, 1.5, { xPercent: 100, scale: 1.3, delay: -1.5, ease: Power2.out });
+    });
+}
 
 // Theme toggle functionality
 const toggleButton = document.getElementById('theme-toggle');
