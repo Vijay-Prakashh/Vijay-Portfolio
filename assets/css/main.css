@@ -7760,4 +7760,11 @@ spline-viewer [aria-label*="Spline"] {
   height: 100%;
   background: #ffffff;
   min-height: 100vh;
+  margin-top: 30px  ;
+}
+
+@media(max-width:992px) {
+  #magic {
+    display: none;
+  }
 }
