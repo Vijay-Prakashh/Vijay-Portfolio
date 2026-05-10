@@ -163,53 +163,55 @@ if ($('.reveal').length) {
 
 // Theme toggle functionality
 const toggleButton = document.getElementById('theme-toggle');
-if (localStorage.getItem('theme') === 'dark') {
-    document.body.classList.add('light-mode');
-    toggleButton.checked = true;
-}
-toggleButton.addEventListener('change', () => {
-    document.body.classList.toggle('light-mode');
-
-    if (document.body.classList.contains('light-mode')) {
-        localStorage.setItem('theme', 'light');
-    } else {
-        localStorage.setItem('theme', 'dark-mode');
+if (toggleButton) {
+    if (localStorage.getItem('theme') === 'dark') {
+        document.body.classList.add('light-mode');
+        toggleButton.checked = true;
     }
-});
-
-// UPDATE: I was able to get this working again... Enjoy!
-var cursor = document.querySelector('.procus-cursor');
-var cursorinner = document.querySelector('.procus-cursor2');
-var a = document.querySelectorAll('a');
-
-document.addEventListener('mousemove', function (e) {
-    var x = e.clientX;
-    var y = e.clientY;
-    cursor.style.transform = `translate3d(calc(${e.clientX}px - 50%), calc(${e.clientY}px - 50%), 0)`
-});
-
-document.addEventListener('mousemove', function (e) {
-    var x = e.clientX;
-    var y = e.clientY;
-    cursorinner.style.left = x + 'px';
-    cursorinner.style.top = y + 'px';
-});
-
-document.addEventListener('mousedown', function () {
-    cursor.classList.add('click');
-    cursorinner.classList.add('cursorinnerhover')
-});
-
-document.addEventListener('mouseup', function () {
-    cursor.classList.remove('click')
-    cursorinner.classList.remove('cursorinnerhover')
-});
-
-a.forEach(item => {
-    item.addEventListener('mouseover', () => {
-        cursor.classList.add('hover');
+    toggleButton.addEventListener('change', () => {
+        document.body.classList.toggle('light-mode');
+        if (document.body.classList.contains('light-mode')) {
+            localStorage.setItem('theme', 'light');
+        } else {
+            localStorage.setItem('theme', 'dark-mode');
+        }
     });
-    item.addEventListener('mouseleave', () => {
-        cursor.classList.remove('hover');
+}
+
+// Custom Cursor Functionality
+const cursor = document.querySelector('.procus-cursor');
+const cursorinner = document.querySelector('.procus-cursor2');
+const links = document.querySelectorAll('a, button, .click-here, .swiper-button-next, .swiper-button-prev');
+
+if (cursor && cursorinner) {
+    document.addEventListener('mousemove', function (e) {
+        const x = e.clientX;
+        const y = e.clientY;
+        
+        // Use requestAnimationFrame for smoother performance
+        requestAnimationFrame(() => {
+            cursor.style.transform = `translate3d(calc(${x}px - 50%), calc(${y}px - 50%), 0)`;
+            cursorinner.style.left = x + 'px';
+            cursorinner.style.top = y + 'px';
+        });
     });
-})
+
+    document.addEventListener('mousedown', function () {
+        cursor.classList.add('click');
+        cursorinner.classList.add('cursorinnerhover');
+    });
+
+    document.addEventListener('mouseup', function () {
+        cursor.classList.remove('click');
+        cursorinner.classList.remove('cursorinnerhover');
+    });
+
+    links.forEach(item => {
+        item.addEventListener('mouseover', () => {
+            cursor.classList.add('hover');
+        });
+        item.addEventListener('mouseleave', () => {
+            cursor.classList.remove('hover');
+        });
+    });
+}
