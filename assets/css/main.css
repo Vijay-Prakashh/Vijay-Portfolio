@@ -7190,14 +7190,19 @@ backdrop-filter: blur(5px); */
     /* top: 50px; */
     /* left: 50px; */
     margin-left: 80px;
-
+    margin-top: 20px  ;
   }
-.main-hero-area {
-  padding: 210px 0 50px;
-}
+
+  .header .vl-btn1 {
+    display: none;
+  }
+
+  .main-hero-area {
+    padding: 180px 0 50px;
+  }
 
   .header-area.homepage1 {
-    margin-top: 50px;
+    margin-top: 40px;
   }
 
   .portfolio-slide .slider {
